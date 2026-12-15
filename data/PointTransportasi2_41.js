@@ -1,0 +1,1 @@
+var json_PointTransportasi2_41 = {"type":"FeatureCollection","name":"PointTransportasi2_41","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Nama":"Halte Bus Trans Banyumas","Alamat":"Notog"},"geometry":{"type":"Point","coordinates":[109.214505990978765,-7.48750813141985]}}]}

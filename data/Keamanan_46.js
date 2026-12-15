@@ -1,0 +1,1 @@
+var json_Keamanan_46 = {"type":"FeatureCollection","name":"Keamanan_46","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Nama":"Polsek Patikraja","Alamat":"Notog"},"geometry":{"type":"Point","coordinates":[109.214231256177158,-7.484268044887222]}}]}

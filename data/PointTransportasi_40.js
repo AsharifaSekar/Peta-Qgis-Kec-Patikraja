@@ -1,0 +1,1 @@
+var json_PointTransportasi_40 = {"type":"FeatureCollection","name":"PointTransportasi_40","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Nama":"Stasiun Kereta Api","Alamat":"Notog"},"geometry":{"type":"Point","coordinates":[109.213434064225751,-7.485898484244785]}}]}
